@@ -26,4 +26,10 @@ To make sure that everything is done right you can try to import `com.maxblument
         //...
     }
 
-2)
+2) Write a presenter for the activity. That should extend `BaseActivityPresenter` and is parametrised with the activities interface:
+
+    public class MyPresenter extends BaseActivityPresenter<MyActivityView> {
+        //...
+    }
+
+3)
