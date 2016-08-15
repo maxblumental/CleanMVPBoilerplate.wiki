@@ -20,16 +20,20 @@ To make sure that everything is done right you can try to import `com.maxblument
 
 ### Implementation of an activity
 
-1) Write an interface describing what the activity does as a view. The interface should extend `ActivityView`.        
+1) Write an interface describing what the activity does as a view. The interface must extend `ActivityView`.        
 
     public interface MyActivityView extends ActivityView {
         //...
     }
 
-2) Write a presenter for the activity. The presenter must extend `BaseActivityPresenter` and is parametrised with the activity's interface:
+2) Write a presenter for the activity. The presenter must extend `BaseActivityPresenter` which is parametrised with the activity's interface:
 
     public class MyPresenter extends BaseActivityPresenter<MyActivityView> {
         //...
     }
 
-3)
+3) Write the activity itself:
+
+    public class MyActivity extends BaseActivity<MyPresenter> implements MyActivityView {
+        //...
+    }
