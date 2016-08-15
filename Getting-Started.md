@@ -18,7 +18,7 @@ To make sure that everything is done right you can try to import `com.maxblument
 
 ## Presentation layer overview
 
-### Implementation of an activity
+### Implementation of an Activity
 
 1) Write an interface describing what the activity does as a view. The interface must extend `ActivityView`:        
 
@@ -38,7 +38,7 @@ To make sure that everything is done right you can try to import `com.maxblument
         //...
     }
 
-### Implementation of a fragment
+### Implementation of a Fragment
 
 It's very similar to the case of activity. The only difference is that now you have to parametrise `BaseFragment` and `BaseFragmentPresenter` with the hosting activity's interface:
 
