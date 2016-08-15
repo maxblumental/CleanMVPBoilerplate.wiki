@@ -16,4 +16,14 @@ Put the Android archive to your application module's `libs/` directory and make 
 
 To make sure that everything is done right you can try to import `com.maxblumental.cleanmvp.view.ActivityView` interface.
 
-## Hello World: presentation layer.
+## Presentation layer overview
+
+### Implementation of an activity
+
+1) Write an interface describing what the activity does as a view. The interface should extend `ActivityView`.        
+
+    public interface MyActivityView extends ActivityView {
+        //...
+    }
+
+2)
