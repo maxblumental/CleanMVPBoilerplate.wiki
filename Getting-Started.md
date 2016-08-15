@@ -26,7 +26,7 @@ To make sure that everything is done right you can try to import `com.maxblument
         //...
     }
 
-2) Write a presenter for the activity. That should extend `BaseActivityPresenter` and is parametrised with the activities interface:
+2) Write a presenter for the activity. The presenter must extend `BaseActivityPresenter` and is parametrised with the activity's interface:
 
     public class MyPresenter extends BaseActivityPresenter<MyActivityView> {
         //...
