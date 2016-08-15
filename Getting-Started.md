@@ -20,7 +20,7 @@ To make sure that everything is done right you can try to import `com.maxblument
 
 ### Implementation of an activity
 
-1) Write an interface describing what the activity does as a view. The interface must extend `ActivityView`.        
+1) Write an interface describing what the activity does as a view. The interface must extend `ActivityView`:        
 
     public interface MyActivityView extends ActivityView {
         //...
@@ -35,5 +35,24 @@ To make sure that everything is done right you can try to import `com.maxblument
 3) Write the activity itself:
 
     public class MyActivity extends BaseActivity<MyPresenter> implements MyActivityView {
+        //...
+    }
+
+### Implementation of a fragment
+
+It's very similar to the case of activity. The only difference is that now you have to parametrise `BaseFragment` and `BaseFragmentPresenter` with the hosting activity's interface:
+
+1) 
+    public interface MyFragmentView extends FragmentView<MyActivityView> {
+        //...
+    }
+
+2) 
+    public class MyFragmentPresenter extends BaseActivityPresenter<MyFragmentView, MyActivityView> {
+        //...
+    }
+
+3) 
+    public class MyFragment extends BaseFragment<MyFragmentPresenter, MyActivityView> implements MyActivityView {
         //...
     }
