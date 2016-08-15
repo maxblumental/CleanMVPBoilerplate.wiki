@@ -43,16 +43,19 @@ To make sure that everything is done right you can try to import `com.maxblument
 It's very similar to the case of activity. The only difference is that now you have to parametrise `BaseFragment` and `BaseFragmentPresenter` with the hosting activity's interface:
 
 1) 
+
     public interface MyFragmentView extends FragmentView<MyActivityView> {
         //...
     }
 
 2) 
+
     public class MyFragmentPresenter extends BaseActivityPresenter<MyFragmentView, MyActivityView> {
         //...
     }
 
 3) 
+
     public class MyFragment extends BaseFragment<MyFragmentPresenter, MyActivityView> implements MyActivityView {
         //...
     }
