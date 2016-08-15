@@ -16,3 +16,5 @@ Put the Android archive to your application module's `libs/` directory and make 
 
 To make sure that everything is done right you can try to import `com.maxblumental.cleanmvp.view.ActivityView` interface.
 
+## Hello World: presentation layer.
+
