@@ -1,0 +1,18 @@
+## Add CleanMVP to your project
+
+From the [release page](https://github.com/maxblumental/CleanMVPBoilerplate/releases) you can download the latest Android archive (`cleanmvp-x.y.z.aar` file) of the framework.
+
+Put the Android archive to your application module's `libs/` directory and make sure that your module level `build.gradle` can find and compile it:
+
+    dependencies {
+      //...
+      compile(name:'cleanmvp-x.y.z', ext:'aar')
+    }
+    repositories{
+      flatDir{
+        dirs 'libs'
+      }
+    }
+
+To make sure that everything is done right you can try to import `com.maxblumental.cleanmvp.view.ActivityView` interface.
+
