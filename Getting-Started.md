@@ -50,7 +50,7 @@ It's very similar to the case of activity. The only difference is that now you h
 
 2) 
 
-    public class MyFragmentPresenter extends BaseActivityPresenter<MyFragmentView, MyActivityView> {
+    public class MyFragmentPresenter extends BaseFragmentPresenter<MyFragmentView, MyActivityView> {
         //...
     }
 
